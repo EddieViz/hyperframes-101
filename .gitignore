@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Local environment
+.env
+.env.local
+
+# Render outputs (re-renderable, large)
+renders/
+*/renders/
+**/renders/
+
+# Raw recordings (large, project-specific — keep in cloud storage, not git)
+raw-media/*
+!raw-media/.gitkeep
+
+# Per-project trim scratch
+*-temp.h264
+*-sdr.mp4
+*-1080p.mp4
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local-only
+.claude/settings.local.json
+
+# Frame-verification scratch
+*/renders/frames/

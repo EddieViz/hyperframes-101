@@ -1,0 +1,47 @@
+/* ============================================================
+ * [Brand Name] — Brand Tokens
+ *
+ * Canonical contract: every composition reads brand values
+ * through these custom properties. Do NOT rename them.
+ * Add brand-specific extras as `--brand-<role>` below.
+ *
+ * Imported by composition <head> as:
+ *   <link rel="stylesheet" href="assets/brand/tokens.css">
+ * ============================================================ */
+
+:root {
+  /* ── Colors ─────────────────────────────────────────────── */
+  --brand-bg:        #______;   /* primary canvas */
+  --brand-fg:        #______;   /* primary text / foreground */
+  --brand-primary:   #______;   /* main brand color */
+  --brand-accent:    #______;   /* secondary accent / highlights */
+  --brand-hot:       #______;   /* warm contrast accent */
+  --brand-success:   #______;   /* positive / correct */
+  --brand-error:     #______;   /* negative / wrong */
+  --brand-muted:     #______;   /* dim text / meta */
+  --brand-surface:   rgba(0, 0, 0, 0.55);   /* translucent panel bg */
+  --brand-border:    rgba(255, 255, 255, 0.10); /* subtle borders */
+
+  /* ── Type ───────────────────────────────────────────────── */
+  --brand-font-display: '____________', sans-serif;  /* headlines, badges */
+  --brand-font-body:    '____________', sans-serif;  /* body, captions */
+  --brand-font-mono:    '____________', ui-monospace, monospace; /* labels, stats */
+
+  /* ── Radius (optional, brand-specific) ──────────────────── */
+  --brand-radius-sm: 8px;
+  --brand-radius-md: 14px;
+  --brand-radius-lg: 24px;
+
+  /* ── Brand-specific extras (add freely, document in DESIGN.md) ── */
+  /* --brand-glow:     ...;  */
+  /* --brand-gradient: linear-gradient(...); */
+}
+
+/* ============================================================
+ * Optional: load fonts here so compositions don't have to.
+ * Uncomment + edit if your brand uses Google Fonts.
+ * ============================================================ */
+
+/*
+@import url('https://fonts.googleapis.com/css2?family=YOUR_DISPLAY:wght@400;700&family=YOUR_BODY:wght@300;500&display=swap');
+*/

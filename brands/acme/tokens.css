@@ -1,0 +1,59 @@
+/* ============================================================
+ * ACME — Brand Tokens
+ *
+ * Mood: Minimal / clean / editorial. Dark canvas, single warm
+ * accent (ochre), serif display. Premium and restrained.
+ * Fonts: Instrument Serif (display), Inter (body), JetBrains Mono.
+ *
+ * Imported by composition <head> as:
+ *   <link rel="stylesheet" href="assets/brand/tokens.css">
+ * ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  /* ── Colors ─────────────────────────────────────────────── */
+  --brand-bg:        #0A0A0A;                        /* near-black canvas */
+  --brand-fg:        #F4F1EA;                        /* warm paper-white text */
+  --brand-primary:   #C9A66B;                        /* ochre — main warm accent */
+  --brand-accent:    #5B89E0;                        /* desaturated blue — cool counterpoint */
+  --brand-hot:       #D6553B;                        /* terracotta — emphasis only */
+  --brand-success:   #4FAE7A;                        /* muted green */
+  --brand-error:     #C7424B;                        /* restrained red */
+  --brand-muted:     #807973;                        /* warm grey for dim text */
+  --brand-surface:   rgba(20, 18, 15, 0.65);         /* warm dark translucent */
+  --brand-border:    rgba(244, 241, 234, 0.12);      /* warm white at 12% — hairlines */
+
+  /* ── Type ───────────────────────────────────────────────── */
+  --brand-font-display: 'Instrument Serif', 'Times New Roman', serif;
+  --brand-font-body:    'Inter', system-ui, sans-serif;
+  --brand-font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  /* ── Radius ─────────────────────────────────────────────── */
+  /* Editorial: minimal radius. Hairline borders, square edges. */
+  --brand-radius-sm: 2px;
+  --brand-radius-md: 4px;
+  --brand-radius-lg: 8px;
+
+  /* ── Brand-specific extras ──────────────────────────────── */
+  --brand-glow-warm:  0 0 32px rgba(201, 166, 107, 0.35);     /* ochre halo */
+  --brand-glow-hot:   0 0 32px rgba(214, 85, 59, 0.4);        /* terracotta halo for emphasis */
+  --brand-shadow-soft: 0 8px 32px rgba(0, 0, 0, 0.55);        /* soft editorial card shadow */
+  --brand-rule:       1px solid var(--brand-border);          /* canonical hairline rule */
+}
+
+/* ============================================================
+ * Wordmark — text-based logo, no image file.
+ * Apply class="brand-wordmark" to a <div> or <span>.
+ * Override `--wordmark-text` per scene if needed.
+ * ============================================================ */
+.brand-wordmark {
+  --wordmark-text: 'ACME';
+  font-family: var(--brand-font-display);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: var(--brand-fg);
+  text-shadow: var(--brand-glow-warm);
+}
+.brand-wordmark::before { content: var(--wordmark-text); }

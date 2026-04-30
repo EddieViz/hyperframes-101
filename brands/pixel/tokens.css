@@ -1,0 +1,81 @@
+/* ============================================================
+ * Pixel — Brand Tokens
+ *
+ * Palette: PICO-8 (Lexaloffle, public domain)
+ * Canvas: dark
+ * Fonts: Pixelify Sans (display), Silkscreen (mono), Inter (body)
+ *
+ * Imported by composition <head> as:
+ *   <link rel="stylesheet" href="assets/brand/tokens.css">
+ * ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ── Colors (PICO-8) ────────────────────────────────────── */
+  --brand-bg:        #1D2B53;   /* dark-blue — primary canvas */
+  --brand-fg:        #FFF1E8;   /* white — primary text */
+  --brand-primary:   #29ADFF;   /* blue — main brand color */
+  --brand-accent:    #FFEC27;   /* yellow — highlights, CTAs, numbers */
+  --brand-hot:       #FF77A8;   /* pink — warm contrast accent */
+  --brand-success:   #00E436;   /* green */
+  --brand-error:     #FF004D;   /* red */
+  --brand-muted:     #C2C3C7;   /* light-grey — dim text */
+  --brand-surface:   rgba(29, 43, 83, 0.75);          /* translucent dark-blue panels */
+  --brand-border:    rgba(255, 241, 232, 0.18);       /* white at 18% — pixel hairlines */
+
+  /* ── Full PICO-8 palette (use freely) ───────────────────── */
+  --pico-black:        #000000;
+  --pico-dark-blue:    #1D2B53;
+  --pico-dark-purple:  #7E2553;
+  --pico-dark-green:   #008751;
+  --pico-brown:        #AB5236;
+  --pico-dark-grey:    #5F574F;
+  --pico-light-grey:   #C2C3C7;
+  --pico-white:        #FFF1E8;
+  --pico-red:          #FF004D;
+  --pico-orange:       #FFA300;
+  --pico-yellow:       #FFEC27;
+  --pico-green:        #00E436;
+  --pico-blue:         #29ADFF;
+  --pico-lavender:     #83769C;
+  --pico-pink:         #FF77A8;
+  --pico-peach:        #FFCCAA;
+
+  /* ── Type ───────────────────────────────────────────────── */
+  --brand-font-display: 'Pixelify Sans', system-ui, sans-serif;       /* headlines, badges, hero text */
+  --brand-font-body:    'Inter', system-ui, sans-serif;               /* body, captions, longer copy */
+  --brand-font-mono:    'Silkscreen', ui-monospace, monospace;        /* labels, stats, terminal lines */
+
+  /* ── Radius ─────────────────────────────────────────────── */
+  /* Pixel art is square. Default to 0; tiny rounding only when truly needed. */
+  --brand-radius-sm: 0px;
+  --brand-radius-md: 0px;
+  --brand-radius-lg: 4px;
+
+  /* ── Brand-specific extras ──────────────────────────────── */
+  --brand-pixel-step:    8px;                                   /* base grid unit; scale layout in multiples */
+  --brand-scanline:      repeating-linear-gradient(
+                            0deg,
+                            rgba(0,0,0,0.0) 0px,
+                            rgba(0,0,0,0.0) 2px,
+                            rgba(0,0,0,0.18) 2px,
+                            rgba(0,0,0,0.18) 3px
+                         );                                     /* CRT scanline overlay */
+  --brand-glow-accent:   0 0 0 2px var(--brand-accent),
+                         0 0 16px rgba(255, 236, 39, 0.55);     /* chunky pixel halo, yellow */
+  --brand-glow-hot:      0 0 0 2px var(--brand-hot),
+                         0 0 16px rgba(255, 119, 168, 0.55);    /* chunky pixel halo, pink */
+  --brand-shadow-block:  4px 4px 0 0 rgba(0, 0, 0, 0.85);       /* hard offset shadow, no blur */
+}
+
+/* ============================================================
+ * Pixel-rendering helper class.
+ * Apply to any <img>, <svg>, or <canvas> sprite to disable
+ * smoothing — preserves crisp pixel edges at any scale.
+ * ============================================================ */
+.pixel {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  -ms-interpolation-mode: nearest-neighbor;
+}
